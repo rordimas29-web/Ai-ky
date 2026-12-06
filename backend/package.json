@@ -1,0 +1,19 @@
+{
+  "name": "pkai-backend",
+  "version": "1.0.0",
+  "description": "Backend PKAI (PROJEK KYBORD AI) - jembatan keyboard Android ke OpenAI Responses API",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "openai": "^7.71.0"
+  }
+}

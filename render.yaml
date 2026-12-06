@@ -1,0 +1,17 @@
+# Blueprint Render.com (opsional). Render juga bisa diatur manual lewat dashboard.
+services:
+  - type: web
+    name: pkai-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.4-mini
+      - key: PKAI_TOKEN
+        sync: false
